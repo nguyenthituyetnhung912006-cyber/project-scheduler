@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Lịch & Nhiệm Vụ</title>
+    <link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📅 Tạo Sự kiện / Nhiệm vụ Mới</h1>
+
+        <form id="event-form">
+            <div class="form-group">
+                <label for="title">Tên:</label>
+                <input type="text" id="title" required>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Mô tả:</label>
+                <textarea id="description"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="startTime">Thời gian Bắt đầu:</label>
+                <input type="datetime-local" id="startTime" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="endTime">Thời gian Kết thúc:</label>
+                <input type="datetime-local" id="endTime">
+            </div>
+
+            <div class="form-group">
+                <label for="location">Địa điểm:</label>
+                <input type="text" id="location">
+            </div>
+
+            <button type="submit" id="submit-button" class="btn-primary">Lưu Sự kiện/Nhiệm vụ</button>
+
+            <button type="button" id="cancel-edit-btn" style="display:none; background-color: #dc3545;" class="btn-primary">Hủy Chỉnh sửa</button>
+
+        </form>
+
+        <section id="calendar-view">
+            <h2>Lịch Làm Việc</h2>
+            <p>Nội dung lịch (Tháng/Tuần/Ngày) sẽ được hiển thị ở đây.</p>
+        </section>
+    </div>
+    
+    <script src="src/App.js"></script>
+</body>
+</html>
